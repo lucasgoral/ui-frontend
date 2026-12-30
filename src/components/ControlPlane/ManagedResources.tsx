@@ -6,7 +6,6 @@ import {
   AnalyticalTableScaleWidthMode,
   Button,
   Panel,
-  Title,
   Toolbar,
   ToolbarSpacer,
   Link,
@@ -45,6 +44,7 @@ import { ApiConfigContext } from '../Shared/k8s';
 import { useHasMcpAdminRights as _useHasMcpAdminRights } from '../../spaces/mcp/auth/useHasMcpAdminRights.ts';
 import { useNavigateToTab } from '../../hooks/useNavigateToTab.ts';
 import { deduplicateManagedResources } from '../../utils/managedResourceVersion.ts';
+import { Title } from '../Ui/Title';
 
 interface StatusFilterColumn {
   filterValue?: string;

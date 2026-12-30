@@ -1,4 +1,4 @@
-import { Bar, Button, Label, Popover, Text, Title } from '@ui5/webcomponents-react';
+import { Bar, Button, Popover } from '@ui5/webcomponents-react';
 import PopoverPlacement from '@ui5/webcomponents/dist/types/PopoverPlacement.js';
 import { useTranslation } from 'react-i18next';
 import { Member } from '../../../lib/api/types/shared/members.ts';
@@ -6,6 +6,9 @@ import { CopyButton } from '../../Shared/CopyButton.tsx';
 import { YamlViewButton } from '../../Yaml/YamlViewButton.tsx';
 import { MembersAvatarView } from './MembersAvatarView.tsx';
 import styles from './WorkspaceInfoPopover.module.css';
+import { Label } from '../../Ui/Label';
+import { Text } from '../../Ui/Text';
+import { Title } from '../../Ui/Title';
 
 interface Props {
   opener: string;

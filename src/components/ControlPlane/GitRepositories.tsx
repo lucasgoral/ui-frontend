@@ -6,15 +6,7 @@ import { formatDateAsTimeAgo } from '../../utils/i18n/timeAgo.ts';
 
 import { YamlViewButton } from '../Yaml/YamlViewButton.tsx';
 import { Fragment, useCallback, useContext, useMemo, useRef, useState } from 'react';
-import {
-  AnalyticalTableColumnDefinition,
-  Panel,
-  Title,
-  Toolbar,
-  ToolbarSpacer,
-  Button,
-  Link,
-} from '@ui5/webcomponents-react';
+import { AnalyticalTableColumnDefinition, Panel, Toolbar, ToolbarSpacer, Button, Link } from '@ui5/webcomponents-react';
 import '@ui5/webcomponents-icons/dist/add';
 import IllustratedError from '../Shared/IllustratedError.tsx';
 import { ResourceStatusCell } from '../Shared/ResourceStatusCell.tsx';
@@ -31,6 +23,7 @@ import { useHasMcpAdminRights } from '../../spaces/mcp/auth/useHasMcpAdminRights
 import StatusFilter from '../Shared/StatusFilter/StatusFilter.tsx';
 import { CreateGitRepositoryDialog } from '../Dialogs/CreateGitRepositoryDialog.tsx';
 import styles from './GitRepositories.module.css';
+import { Title } from '../Ui/Title';
 
 export type GitRepoItem = GitReposResponse['items'][0] & {
   apiVersion?: string;

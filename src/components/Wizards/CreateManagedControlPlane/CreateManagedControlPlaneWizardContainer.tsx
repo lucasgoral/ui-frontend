@@ -11,16 +11,7 @@ import '@ui5/webcomponents-icons/dist/save';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useForm, useWatch } from 'react-hook-form';
 
-import {
-  Bar,
-  BusyIndicator,
-  Button,
-  Dialog,
-  Icon,
-  SplitterElement,
-  SplitterLayout,
-  Text,
-} from '@ui5/webcomponents-react';
+import { Bar, Button, Dialog, SplitterElement, SplitterLayout } from '@ui5/webcomponents-react';
 
 import { SummarizeStep } from './SummarizeStep.tsx';
 import { Trans, useTranslation } from 'react-i18next';
@@ -67,6 +58,9 @@ import { useComponentsQuery as _useComponentsQuery } from '../../../hooks/useCom
 import { useTelemetry } from '../../../lib/telemetry/telemetry.ts';
 import { CustomWizard } from '../../Ui/CustomWizard/CustomWizard.tsx';
 import { CustomWizardStep } from '../../Ui/CustomWizard/CustomWizardStep.tsx';
+import { BusyIndicator } from '../../Ui/BusyIndicator';
+import { Icon } from '../../Ui/Icon';
+import { Text } from '../../Ui/Text';
 
 const YamlBlock = lazy(() => import('../../Yaml/YamlBlock.tsx').then((m) => ({ default: m.YamlBlock })));
 const YamlDiff = lazy(() => import('../../Yaml/YamlDiff.tsx').then((m) => ({ default: m.YamlDiff })));

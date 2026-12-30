@@ -1,13 +1,4 @@
-import {
-  Bar,
-  BusyIndicator,
-  Button,
-  Dialog,
-  MessageStrip,
-  SplitterElement,
-  SplitterLayout,
-  Title,
-} from '@ui5/webcomponents-react';
+import { Bar, Button, Dialog, MessageStrip, SplitterElement, SplitterLayout } from '@ui5/webcomponents-react';
 
 import '@ui5/webcomponents-icons/dist/decline';
 import '@ui5/webcomponents-icons/dist/save';
@@ -35,6 +26,8 @@ import { CustomWizard } from '../Ui/CustomWizard/CustomWizard.tsx';
 import { CustomWizardStep } from '../Ui/CustomWizard/CustomWizardStep.tsx';
 import { ProjectWorkspaceYamlPreview } from './ProjectWorkspaceYamlPreview.tsx';
 import { DiscardChangesConfirmationDialog } from '../Wizards/DiscardChangesConfirmationDialog.tsx';
+import { BusyIndicator } from '../Ui/BusyIndicator';
+import { Title } from '../Ui/Title';
 
 export type OnCreatePayload = Omit<CreateDialogProps, 'componentsList'>;
 

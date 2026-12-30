@@ -1,6 +1,5 @@
 import {
   Button,
-  Icon,
   ResponsivePopover,
   ButtonDomRef,
   PopoverDomRef,
@@ -16,6 +15,7 @@ import type { ControlPlaneStatusCondition } from '../../lib/api/types/crate/cont
 
 import { ButtonClickEventDetail } from '@ui5/webcomponents/dist/Button.js';
 import { LinkClickEventDetail } from '@ui5/webcomponents/dist/Link.js';
+import { Icon } from '../Ui/Icon';
 export interface ResourceStatusCellProps {
   isOk: boolean;
   transitionTime: string;

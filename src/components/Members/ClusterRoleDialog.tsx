@@ -1,5 +1,5 @@
 import '@ui5/webcomponents-icons/dist/edit';
-import { Bar, BusyIndicator, Button, Dialog, FlexBox, MessageStrip } from '@ui5/webcomponents-react';
+import { Bar, Button, Dialog, MessageStrip } from '@ui5/webcomponents-react';
 import { FC, useContext, useEffect, useMemo, useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import { stringify } from 'yaml';
@@ -11,6 +11,8 @@ import { ListClusterRoles } from '../../lib/api/types/k8s/listClusterRoles.ts';
 import { applyCpResource, type ParsedResource } from '../../hooks/useYamlApplyResource.ts';
 import { ApiConfigContext } from '../Shared/k8s';
 import { YamlViewer } from '../Yaml/YamlViewer.tsx';
+import { BusyIndicator } from '../Ui/BusyIndicator';
+import { FlexBox } from '../Ui/FlexBox';
 import {
   clusterRoleTemplate,
   isReadOnlyClusterRole,

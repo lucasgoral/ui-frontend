@@ -1,11 +1,9 @@
 import {
   Button,
   CheckBox,
-  FlexBox,
   Panel,
   Tab,
   TabContainer,
-  Title,
   Toolbar,
   ToolbarButton,
   ToolbarSpacer,
@@ -25,6 +23,8 @@ import { downloadYamlFile } from './downloadYamlFile.ts';
 import styles from './YamlSidePanel.module.css';
 import { IllustratedBanner } from '../Ui/IllustratedBanner/IllustratedBanner.tsx';
 import { YamlDiff } from './YamlDiff.tsx';
+import { FlexBox } from '../Ui/FlexBox';
+import { Title } from '../Ui/Title';
 
 export interface YamlSidePanelProps {
   resource: Resource;

@@ -1,7 +1,5 @@
 import {
-  FlexBox,
   MessageStrip,
-  Text,
   Link,
   Input,
   Panel,
@@ -15,6 +13,8 @@ import { KubectlTerminal } from './KubectlTerminal';
 import { useState, ReactNode } from 'react';
 import { useTranslation, Trans } from 'react-i18next';
 import { useLink } from '../../../lib/shared/useLink.ts';
+import { FlexBox } from '../../Ui/FlexBox';
+import { Text } from '../../Ui/Text';
 
 export interface FormField {
   id: string;

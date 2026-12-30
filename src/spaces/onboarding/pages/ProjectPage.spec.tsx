@@ -45,7 +45,6 @@ vi.mock('@ui5/webcomponents-react', async (importOriginal) => ({
       {actionsBar}
     </div>
   ),
-  FlexBox: ({ children }: { children: React.ReactNode }) => <div>{children}</div>,
   Button: ({ icon, tooltip, onClick }: { icon?: string; tooltip?: string; onClick?: () => void }) => (
     <button
       data-testid={icon?.startsWith('pushpin') ? 'pin-button' : undefined}

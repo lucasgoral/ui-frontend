@@ -3,12 +3,9 @@ import styles from './ImportMembersDialog.module.css';
 import {
   Button,
   Dialog,
-  FlexBox,
-  Label,
   Option,
   Select,
   AnalyticalTable,
-  Icon,
   AnalyticalTablePropTypes,
   SegmentedButton,
   SegmentedButtonItem,
@@ -26,6 +23,9 @@ import { useTranslation } from 'react-i18next';
 import IllustratedError from '../Shared/IllustratedError.tsx';
 import { TFunction } from 'i18next';
 import { useTelemetry } from '../../lib/telemetry/telemetry.ts';
+import { FlexBox } from '../Ui/FlexBox';
+import { Icon } from '../Ui/Icon';
+import { Label } from '../Ui/Label';
 
 type FilteredFor = 'All' | 'Users' | 'Groups' | 'ServiceAccounts';
 type SourceType = 'Workspace' | 'Project';

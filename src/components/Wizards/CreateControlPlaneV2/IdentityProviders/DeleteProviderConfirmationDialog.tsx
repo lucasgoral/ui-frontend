@@ -1,7 +1,8 @@
 import ButtonDesign from '@ui5/webcomponents/dist/types/ButtonDesign.js';
-import { Bar, Button, Dialog, Text } from '@ui5/webcomponents-react';
+import { Bar, Button, Dialog } from '@ui5/webcomponents-react';
 import { FC } from 'react';
 import { useTranslation } from 'react-i18next';
+import { Text } from '../../../Ui/Text';
 
 interface DeleteProviderConfirmationDialogProps {
   open: boolean;

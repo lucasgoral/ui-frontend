@@ -11,7 +11,6 @@ import {
   Bar,
   Button,
   ButtonDomRef,
-  Label,
   List,
   ListItemStandard,
   ListItemStandardDomRef,
@@ -23,9 +22,7 @@ import {
   ShellBarSpacer,
   Switch,
   Tag,
-  Text,
   TextAreaDomRef,
-  Title,
   Ui5CustomEvent,
 } from '@ui5/webcomponents-react';
 import { ListItemBaseClickEventDetail } from '@ui5/webcomponents/dist/ListItemBase.js';
@@ -56,6 +53,9 @@ import { useSplitter } from '../Splitter/SplitterContext.tsx';
 import { YamlViewButton } from '../Yaml/YamlViewButton.tsx';
 import { FeedbackPopover } from './FeedbackButton.tsx';
 import styles from './ShellBar.module.css';
+import { Label } from '../Ui/Label';
+import { Text } from '../Ui/Text';
+import { Title } from '../Ui/Title';
 
 export function ShellBarComponent({
   useAuthOnboarding = _useAuthOnboarding,

@@ -1,13 +1,4 @@
-import {
-  ResponsivePopover,
-  FlexBox,
-  FlexBoxAlignItems,
-  FlexBoxJustifyContent,
-  Button,
-  PopoverDomRef,
-  ButtonDomRef,
-  LinkDomRef,
-} from '@ui5/webcomponents-react';
+import { ResponsivePopover, Button, PopoverDomRef, ButtonDomRef, LinkDomRef } from '@ui5/webcomponents-react';
 import PopoverPlacement from '@ui5/webcomponents/dist/types/PopoverPlacement.js';
 import '@ui5/webcomponents-icons/dist/copy';
 import { useRef, useState } from 'react';
@@ -24,6 +15,7 @@ import styles from './MCPHealthPopoverButton.module.css';
 import { ConditionsMessageListView } from './ConditionsMessageListView';
 import { getIconForOverallStatus } from './statusUtils.tsx';
 import { buildSupportTicketLink } from './supportTicketLink.ts';
+import { FlexBox, FlexBoxAlignItems, FlexBoxJustifyContent } from '../Ui/FlexBox';
 
 type MCPHealthPopoverButtonProps = {
   mcpStatus:

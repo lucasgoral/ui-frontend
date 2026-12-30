@@ -13,17 +13,13 @@ import '@ui5/webcomponents-icons/dist/copy';
 import '@ui5/webcomponents-icons/dist/download';
 import {
   Bar,
-  BusyIndicator,
   Button,
   Dialog,
-  FlexBox,
-  Icon,
   MessageStrip,
   ObjectStatus,
   ProgressIndicator,
   Tab,
   TabContainer,
-  Text,
 } from '@ui5/webcomponents-react';
 import { useApolloClient } from '@apollo/client/react';
 import { parse, stringify } from 'yaml';
@@ -57,6 +53,10 @@ import {
 import styles from './YamlApplyDialog.module.css';
 import { useCopyToClipboard } from '../../hooks/useCopyToClipboard.ts';
 import { downloadYamlFile } from '../Yaml/downloadYamlFile.ts';
+import { BusyIndicator } from '../Ui/BusyIndicator';
+import { FlexBox } from '../Ui/FlexBox';
+import { Icon } from '../Ui/Icon';
+import { Text } from '../Ui/Text';
 
 type ItemState = 'checking' | 'idle' | 'unsupported' | 'applying';
 type ItemStatus = 'pending' | 'applied' | 'failed';

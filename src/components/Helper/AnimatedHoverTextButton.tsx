@@ -1,4 +1,4 @@
-import { Button, ButtonDomRef, FlexBox, FlexBoxAlignItems } from '@ui5/webcomponents-react';
+import { Button, ButtonDomRef } from '@ui5/webcomponents-react';
 import '@ui5/webcomponents-icons/dist/copy';
 import { JSX, useId, forwardRef } from 'react';
 import type { Ui5CustomEvent } from '@ui5/webcomponents-react-base';
@@ -7,6 +7,7 @@ import type { ButtonClickEventDetail } from '@ui5/webcomponents/dist/Button.js';
 import styles from './AnimatedHoverTextButton.module.css';
 import { getClassNameForOverallStatus } from '../ControlPlane/statusUtils';
 import cx from 'clsx';
+import { FlexBox, FlexBoxAlignItems } from '../Ui/FlexBox';
 type HoverTextButtonProps = {
   id?: string;
   text: string;

@@ -1,5 +1,5 @@
 import { zodResolver } from '@hookform/resolvers/zod';
-import { Bar, Button, Dialog, Option, Select, SelectDomRef, Title, Ui5CustomEvent } from '@ui5/webcomponents-react';
+import { Bar, Button, Dialog, Option, Select, SelectDomRef, Ui5CustomEvent } from '@ui5/webcomponents-react';
 import ButtonDesign from '@ui5/webcomponents/dist/types/ButtonDesign.js';
 import { useCallback, useEffect, useMemo } from 'react';
 import { useForm, useWatch } from 'react-hook-form';
@@ -12,6 +12,7 @@ import { getHighestVersion } from '../../../../utils/componentsVersions.ts';
 import styles from './ComponentInstallDialog.module.css';
 import { createComponentInstallSchema, ComponentInstallFormValues } from './ComponentInstallDialog.schema.ts';
 import { useTelemetry } from '../../../../lib/telemetry/telemetry.ts';
+import { Title } from '../../../../components/Ui/Title';
 
 export interface UseCreateMutationResult {
   create: (variables: { namespace: string; name: string; object: unknown }) => Promise<unknown>;

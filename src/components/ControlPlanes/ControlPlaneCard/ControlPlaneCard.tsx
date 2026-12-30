@@ -7,7 +7,7 @@ import '@ui5/webcomponents-icons/dist/synchronize.js';
 import '@ui5/webcomponents-icons/dist/add.js';
 import '@ui5/webcomponents-icons/dist/arrow-top.js';
 import '@ui5/webcomponents-icons/dist/edit.js';
-import { Card, FlexBox, Icon, Title } from '@ui5/webcomponents-react';
+import { Card } from '@ui5/webcomponents-react';
 import ConnectButton from '../ConnectButton/ConnectButton.tsx';
 import TitleLevel from '@ui5/webcomponents/dist/types/TitleLevel.js';
 import { useContext, useState, useMemo } from 'react';
@@ -58,6 +58,9 @@ import LogoKyverno from '../../../assets/images/logo-kyverno.png';
 import LogoEso from '../../../assets/images/logo-eso.svg';
 import LogoOcm from '../../../assets/images/logo-ocm.svg';
 import LogoKro from '../../../assets/images/logo-kro.svg';
+import { FlexBox } from '../../Ui/FlexBox';
+import { Icon } from '../../Ui/Icon';
+import { Title } from '../../Ui/Title';
 
 interface Props {
   controlPlane: ControlPlaneListItem;

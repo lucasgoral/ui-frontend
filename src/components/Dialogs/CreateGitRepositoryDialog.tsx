@@ -1,4 +1,4 @@
-import { Dialog, Bar, Label, Input, Button, Form, FormGroup, Select, Option } from '@ui5/webcomponents-react';
+import { Dialog, Bar, Input, Button, Form, FormGroup, Select, Option } from '@ui5/webcomponents-react';
 import { useForm, Controller } from 'react-hook-form';
 import { useTranslation } from 'react-i18next';
 import { useId } from 'react';
@@ -6,6 +6,7 @@ import { z } from 'zod';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { useCreateGitRepository as _useCreateGitRepository } from '../../hooks/useCreateGitRepository';
 import styles from './CreateGitRepositoryDialog.module.css';
+import { Label } from '../Ui/Label';
 
 interface CreateGitRepositoryDialogProps {
   isOpen: boolean;

@@ -3,9 +3,7 @@ import {
   Button,
   CheckBox,
   CheckBoxDomRef,
-  FlexBox,
   Grid,
-  Icon,
   Input,
   InputDomRef,
   List,
@@ -13,7 +11,6 @@ import {
   Option,
   Select,
   SelectDomRef,
-  Text,
   Ui5CustomEvent,
 } from '@ui5/webcomponents-react';
 import styles from './ComponentsSelection.module.css';
@@ -22,6 +19,9 @@ import { useTranslation } from 'react-i18next';
 import { ComponentsListItem } from '../../lib/api/types/crate/createManagedControlPlane.ts';
 import { getSelectedComponents } from './ComponentsSelectionContainer.tsx';
 import IllustratedError from '../Shared/IllustratedError.tsx';
+import { FlexBox } from '../Ui/FlexBox';
+import { Icon } from '../Ui/Icon';
+import { Text } from '../Ui/Text';
 
 export interface ComponentsSelectionProps {
   componentsList: ComponentsListItem[];

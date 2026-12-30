@@ -1,7 +1,6 @@
 import {
   Button,
   CheckBox,
-  FlexBox,
   Panel,
   Tab,
   TabContainer,
@@ -31,6 +30,7 @@ import { YamlBlock } from './YamlBlock.tsx';
 import type { McpComponentKind } from './YamlViewButton.tsx';
 import type { ServiceKey } from '../../spaces/controlPlaneV2/helpers/controlPlaneV2Services.ts';
 import styles from './YamlMultiTabSidePanel.module.css';
+import { FlexBox } from '../Ui/FlexBox';
 
 export type MultiTabKey = 'controlplane' | McpComponentKind;
 

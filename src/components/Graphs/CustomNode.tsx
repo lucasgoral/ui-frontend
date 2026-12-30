@@ -1,10 +1,11 @@
 import React from 'react';
-import { Button, Icon } from '@ui5/webcomponents-react';
+import { Button } from '@ui5/webcomponents-react';
 
 import styles from './CustomNode.module.css';
 import { Handle, Position } from '@xyflow/react';
 import { ConditionsViewButton } from '../Shared/ConditionsViewButton.tsx';
 import { ControlPlaneStatusCondition } from '../../lib/api/types/crate/controlPlanes.ts';
+import { Icon } from '../Ui/Icon';
 
 export interface CustomNodeProps {
   label: string;

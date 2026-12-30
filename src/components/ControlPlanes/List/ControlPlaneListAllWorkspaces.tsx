@@ -1,4 +1,4 @@
-import { Button, FlexBox, IllustratedMessage } from '@ui5/webcomponents-react';
+import { Button, IllustratedMessage } from '@ui5/webcomponents-react';
 import '@ui5/webcomponents-fiori/dist/illustrations/NoData.js';
 import '@ui5/webcomponents-fiori/dist/illustrations/EmptyList.js';
 import '@ui5/webcomponents-fiori/dist/illustrations/NoSearchResults.js';
@@ -14,6 +14,7 @@ import { useLink } from '../../../lib/shared/useLink.ts';
 import { useAuthOnboarding } from '../../../spaces/onboarding/auth/AuthContextOnboarding.tsx';
 import { Workspace } from '../../../spaces/onboarding/types/Workspace.ts';
 import { ControlPlaneListWorkspaceGridTile } from './ControlPlaneListWorkspaceGridTile.tsx';
+import { FlexBox } from '../../Ui/FlexBox';
 
 interface Props {
   projectName: string;

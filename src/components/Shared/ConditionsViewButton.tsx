@@ -1,6 +1,5 @@
 import {
   Button,
-  Icon,
   ResponsivePopover,
   ButtonDomRef,
   PopoverDomRef,
@@ -16,6 +15,7 @@ import { ButtonClickEventDetail } from '@ui5/webcomponents/dist/Button.js';
 import { LinkClickEventDetail } from '@ui5/webcomponents/dist/Link.js';
 import { ConditionMessageItem } from '../ControlPlane/ConditionMessageItem.tsx';
 import { ConditionsMessageListView } from '../ControlPlane/ConditionsMessageListView.tsx';
+import { Icon } from '../Ui/Icon';
 export interface ConditionsViewButtonProps {
   isOk: boolean;
   conditions: ControlPlaneStatusCondition[];
