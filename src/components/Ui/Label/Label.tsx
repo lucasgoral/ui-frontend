@@ -14,7 +14,10 @@ export interface LabelProps {
   className?: string;
   /** Content rendered after the label text (e.g. an info icon) */
   endContent?: ReactNode;
-  /** Associates the label with a form control — maps to htmlFor */
+  /**
+   * Associates the label with a form control.
+   * Named `for` (not React's `htmlFor`) to match the UI5 Label API used at all call sites.
+   */
   for?: string;
   required?: boolean;
   style?: CSSProperties;
@@ -31,12 +34,7 @@ export function Label({
   'data-testid': dataTestId,
 }: LabelProps) {
   return (
-    <label
-      className={cx(styles.label, required && styles.required, className)}
-      data-testid={dataTestId}
-      htmlFor={htmlFor}
-      style={style}
-    >
+    <label className={cx(styles.label, className)} data-testid={dataTestId} htmlFor={htmlFor} style={style}>
       {children}
       {required && (
         <span aria-hidden="true" className={styles.asterisk}>

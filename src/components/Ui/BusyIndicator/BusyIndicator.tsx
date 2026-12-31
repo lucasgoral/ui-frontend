@@ -64,6 +64,7 @@ export function BusyIndicator({
 
   return (
     <div
+      aria-busy={active}
       className={cx(styles.wrapper, className)}
       data-active={active ? 'true' : undefined}
       data-cy={dataCy}

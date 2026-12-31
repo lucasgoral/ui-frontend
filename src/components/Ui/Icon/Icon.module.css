@@ -38,3 +38,7 @@
 .designNeutral {
   color: var(--sapNeutralElementColor);
 }
+
+.designNonInteractive {
+  color: var(--sapContent_NonInteractiveIconColor);
+}

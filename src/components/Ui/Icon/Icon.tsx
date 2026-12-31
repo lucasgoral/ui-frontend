@@ -10,33 +10,36 @@ import cx from 'clsx';
 
 import styles from './Icon.module.css';
 
-export type IconDesign = 'Default' | 'Positive' | 'Critical' | 'Negative' | 'Information' | 'Neutral';
+export type IconDesign =
+  'Default' | 'Positive' | 'Critical' | 'Negative' | 'Information' | 'Neutral' | 'NonInteractive';
 
 export interface IconProps {
   /** SAP icon name, e.g. "add" or the full module path like "SAP-icons-v5/add" */
   name: string | undefined;
   accessibleName?: string;
   className?: string;
+  'data-cy'?: string;
+  'data-testid'?: string;
   design?: IconDesign;
   /**
-   * Shows the accessibleName as a native browser tooltip on hover.
+   * Shows the accessibleName as a native browser tooltip on hover via the HTML `title` attribute.
    * Note: the Button component has a richer tooltip via the tooltip prop.
    */
   showTooltip?: boolean;
   slot?: string;
   style?: CSSProperties;
-  'data-testid'?: string;
 }
 
 export function Icon({
   name,
   accessibleName,
   className,
+  'data-cy': dataCy,
+  'data-testid': dataTestId,
   design = 'Default',
   showTooltip,
   slot,
   style,
-  'data-testid': dataTestId,
 }: IconProps) {
   const iconData = name ? (getIconDataSync(name) as IconData | undefined) : undefined;
 
@@ -49,14 +52,15 @@ export function Icon({
       aria-hidden={accessibleName ? undefined : true}
       aria-label={accessibleName}
       className={cx(styles.icon, design !== 'Default' && styles[`design${design}`], className)}
+      data-cy={dataCy}
       data-name={name}
       data-testid={dataTestId}
       role={accessibleName ? 'img' : undefined}
       slot={slot}
       style={style}
+      title={showTooltip && accessibleName ? accessibleName : undefined}
     >
-      <svg data-name={name} fill="currentColor" viewBox={viewBox}>
-        {showTooltip && accessibleName && <title>{accessibleName}</title>}
+      <svg fill="currentColor" viewBox={viewBox}>
         {paths.map((d, i) => (
           <path key={i} d={d} />
         ))}

@@ -23,6 +23,9 @@ export type TitleLevel = (typeof TitleLevel)[keyof typeof TitleLevel];
 export interface TitleProps {
   children?: ReactNode;
   className?: string;
+  'data-cy'?: string;
+  'data-testid'?: string;
+  id?: string;
   /** Semantic heading level (affects HTML tag). @default "H5" */
   level?: TitleLevel | string;
   /** Visual size, independent of semantic level. Defaults to the value of level. */
@@ -48,12 +51,27 @@ const sizeClassMap: Record<string, string> = {
   H6: styles.sizeH6,
 };
 
-export function Title({ children, className, level = 'H5', size, style }: TitleProps) {
+export function Title({
+  children,
+  className,
+  'data-cy': dataCy,
+  'data-testid': dataTestId,
+  id,
+  level = 'H5',
+  size,
+  style,
+}: TitleProps) {
   const Tag = tagMap[level] ?? 'h5';
   const sizeClass = sizeClassMap[size ?? level] ?? styles.sizeH5;
 
   return (
-    <Tag className={cx(styles.title, sizeClass, className)} style={style}>
+    <Tag
+      className={cx(styles.title, sizeClass, className)}
+      data-cy={dataCy}
+      data-testid={dataTestId}
+      id={id}
+      style={style}
+    >
       {children}
     </Tag>
   );
